@@ -1,1 +1,76 @@
-# House-price-prediction
+# House Price Prediction in Bengaluru
+
+A machine learning project to predict house prices in Bengaluru using regression models.
+
+## 📂 Project Structure
+
+├── dataset.csv              # The dataset containing features and house prices
+├── House price preds in bnglr.ipynb   # Jupyter notebook with data exploration, model building
+└── app.py                    # A simple web app / script to predict house price from input
+
+## 🔍 Overview
+
+- **Goal**: Build a model that can estimate house prices in Bengaluru based on features (e.g. location, size, etc.).  
+- **Approach**:  
+  1. Load and explore the dataset  
+  2. Clean and preprocess data  
+  3. Train regression models  
+  4. Evaluate performance  
+  5. Deploy model via a small app (in `app.py`)  
+
+## 📦 Setup & Usage
+
+### Prerequisites
+
+You need Python installed (3.7+ recommended) and these Python packages (you can install via `pip`):
+
+numpy
+pandas
+scikit-learn
+streamlit  
+
+You may also use `requirements.txt` if you add one.
+
+### Running
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/NaveenMR-18/House-Price-Predicition-in-Benguluru.git
+   cd House-Price-Predicition-in-Benguluru
+
+2. Open the notebook:
+
+jupyter notebook "House price preds in bnglr.ipynb"
+
+or run it in VSCode / JupyterLab, etc.
+
+
+3. To start the app (if implemented in app.py):
+
+python app.py
+
+It might start a local server (e.g. http://localhost:5000). Then you can input house features in a form and get price predictions.
+
+
+
+✅ What You Can Improve / Add
+
+Add a requirements.txt for easier installation
+
+Add more error handling in app.py
+
+Improve UI for the web app
+
+Use more data and more advanced models
+
+Add testing scripts or unit tests
+
+Document feature descriptions (what each column means)
+
+
+📜 License & Attribution
+
+Feel free to use, modify, or share this project. Please give credit if you build upon it.
+
+
+
